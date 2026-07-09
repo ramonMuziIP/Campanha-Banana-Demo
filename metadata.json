@@ -1,0 +1,6 @@
+{
+  "name": "Estúdio Nana Banana",
+  "description": "Gerador de criativos de marketing (Post, Banner e Infográfico) com IA seguindo a identidade visual da marca Nana Banana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
